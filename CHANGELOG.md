@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.1 - Unreleased
+
+### Fixed
+
+- Fix serialization of `datetime` objects in `isoline()` and `routes()`
+
+
+
 ## [1.1.0] - 2026-11-09
 
 ### Changed

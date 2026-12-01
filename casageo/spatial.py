@@ -750,8 +750,8 @@ def isoline_result(
                     "unit_system": q.get("unit_system", client.preferred_unit_system),
                     "transport_mode": q.get("transport_mode", DEFAULT_TRANSPORT_MODE),
                     "routing_mode": q.get("routing_mode", DEFAULT_ROUTING_MODE),
-                    "departure_time": q.get("departure_time"),
-                    "arrival_time": q.get("arrival_time"),
+                    "departure_time": and_then(q.get("departure_time"), iso_datetime),
+                    "arrival_time": and_then(q.get("arrival_time"), iso_datetime),
                     "traffic": q.get("traffic"),
                     "avoid_features": and_then(
                         q.get("avoid_features"), split_if_str(",")
@@ -852,8 +852,8 @@ def routes_result(
                     "unit_system": q.get("unit_system", client.preferred_unit_system),
                     "transport_mode": q.get("transport_mode", DEFAULT_TRANSPORT_MODE),
                     "routing_mode": q.get("routing_mode", DEFAULT_ROUTING_MODE),
-                    "departure_time": q.get("departure_time"),
-                    "arrival_time": q.get("arrival_time"),
+                    "departure_time": and_then(q.get("departure_time"), iso_datetime),
+                    "arrival_time": and_then(q.get("arrival_time"), iso_datetime),
                     "traffic": q.get("traffic"),
                     "avoid_features": and_then(
                         q.get("avoid_features"), split_if_str(",")
