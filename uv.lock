@@ -102,14 +102,14 @@ requires-dist = [
 [package.metadata.requires-dev]
 dev = [
     { name = "basedpyright", specifier = "==1.40.2" },
-    { name = "pandas-stubs", specifier = "==2.3.3.260113" },
+    { name = "pandas-stubs", specifier = "==3.1.2.261202" },
     { name = "pytest", specifier = "==9.1.1" },
     { name = "pytest-dotenv", specifier = "==0.5.2" },
     { name = "python-dotenv", specifier = "==1.2.3" },
     { name = "ruff", specifier = "==0.15.12" },
-    { name = "types-geopandas", specifier = "==1.1.1.20251214" },
+    { name = "types-geopandas", specifier = "==1.2.0.20261204" },
     { name = "types-python-dateutil", specifier = "==2.9.0.20260408" },
-    { name = "types-shapely", specifier = "==2.1.0.20260408" },
+    { name = "types-shapely", specifier = "==2.2.0.20261204" },
 ]
 docs = [
     { name = "sphinx", specifier = "==9.1.0" },
@@ -1024,15 +1024,14 @@ wheels = [
 
 [[package]]
 name = "pandas-stubs"
-version = "2.3.3.260113"
+version = "3.1.2.261202"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
-    { name = "types-pytz" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/92/5d/be23854a73fda69f1dbdda7bc10fbd6f930bd1fa87aaec389f00c901c1e8/pandas_stubs-2.3.3.260113.tar.gz", hash = "sha256:076e3724bcaa73de78932b012ec64b3010463d377fa63116f4e6850643d93800", size = 116131, upload-time = "2026-01-13T22:30:16.704Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/31/dcfb313334a0f528a40ae33db05ddb2b5e5eb55002f2393418fb5dd3868a/pandas_stubs-3.1.2.261202.tar.gz", hash = "sha256:56bcb00b225e9226d7541b0db94f6644af1874a7b520624f038725e919f8eb49", size = 123201, upload-time = "2026-12-02T23:34:18.548Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d1/c6/df1fe324248424f77b89371116dab5243db7f052c32cc9fe7442ad9c5f75/pandas_stubs-2.3.3.260113-py3-none-any.whl", hash = "sha256:ec070b5c576e1badf12544ae50385872f0631fc35d99d00dc598c2954ec564d3", size = 168246, upload-time = "2026-01-13T22:30:15.244Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/b7/dd19b78bd7425b317571f01b3beb154dfbe492b92b41dfac17863c989a34/pandas_stubs-3.1.2.261202-py3-none-any.whl", hash = "sha256:062b0a108edc34b058e05b0cd3a6a9ee5d61be2648574b7d9ab4ebf546dffec5", size = 182517, upload-time = "2026-12-02T23:34:17.422Z" },
 ]
 
 [[package]]
@@ -1656,7 +1655,7 @@ wheels = [
 
 [[package]]
 name = "types-geopandas"
-version = "1.1.1.20251214"
+version = "1.2.0.20261204"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
@@ -1664,9 +1663,9 @@ dependencies = [
     { name = "pyproj" },
     { name = "types-shapely" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e7/fa/89734db83e9fc19f1e26793a3377b6e8abf35b99f900a26f95eed2a1868a/types_geopandas-1.1.1.20251214.tar.gz", hash = "sha256:84faf42433a1d664959356350f6be15d44ba9dda109206a9c5e2b39dd6c8a56a", size = 23437, upload-time = "2025-12-14T03:20:37.532Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8c/87/40fec1892376bf20bfd8e59c4db5a8b7c8244ff871ca12b5a2d34b002cd9/types_geopandas-1.2.0.20261204.tar.gz", hash = "sha256:087a6a6923dd95309409ae006473855218aae03d18d7860b40386474f09e37a9", size = 25458, upload-time = "2026-12-04T02:38:58.494Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/66/86/52edc7ed7ab1cb4f2e2a7082e9f61ca03c762eb525937c8e75ae210843bd/types_geopandas-1.1.1.20251214-py3-none-any.whl", hash = "sha256:d488701f9492213410e0592c0b4c8d36e68285121f06f51d8cb8a90fe7abb564", size = 31740, upload-time = "2025-12-14T03:20:36.374Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/ad/6ff93eb7d27a7ff981abd74a7ef9b17f79ea7ac2315a1165d47c0855c012/types_geopandas-1.2.0.20261204-py3-none-any.whl", hash = "sha256:e3af50507cc4a95164427312da9f8413daf74be0f75d0655f96f30ee03fe7ef7", size = 32792, upload-time = "2026-12-04T02:38:57.553Z" },
 ]
 
 [[package]]
@@ -1679,24 +1678,15 @@ wheels = [
 ]
 
 [[package]]
-name = "types-pytz"
-version = "2026.6.0.20261031"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/67/41/d48d94925fa2e76b744628a9ac8c06002271b03181ee8e3f97bf804323f7/types_pytz-2026.6.0.20261031.tar.gz", hash = "sha256:8b559955f0c628f68159865c6f24835f4323c407a4408365b3676a074b524261", size = 11079, upload-time = "2026-10-31T07:39:13.265Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/0b/b28f2d9eb28c36b331f37cfe8c7b118fe26dfc96101b316155d7cf60bd90/types_pytz-2026.6.0.20261031-py3-none-any.whl", hash = "sha256:d0d4fbe482edfb263440421866cba41d25daba37e5584e0cff6712a3b5a9d9e9", size = 10165, upload-time = "2026-10-31T07:39:12.391Z" },
-]
-
-[[package]]
 name = "types-shapely"
-version = "2.1.0.20260408"
+version = "2.2.0.20261204"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/8d/bf9e3eb51249601e22d797481999a06fb34998c4db5c76804394f8a3fa28/types_shapely-2.1.0.20260408.tar.gz", hash = "sha256:8552549d9429baa52ec4331e43b5db3b334fc3a7f30da48663010b7454b1451c", size = 26529, upload-time = "2026-04-08T04:34:42.111Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a6/71/32bd0c51704af79c76b012fd0d827ba8a01f7e35d7ad551bab717ea12714/types_shapely-2.2.0.20261204.tar.gz", hash = "sha256:9ec75472951c57f6d1abe1b98db642ec693b71829c911820c3fc8da84abc8ae2", size = 28616, upload-time = "2026-12-04T02:38:26.876Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8e/3d/cbec691f56e71636192a07bf6809f598bed06d869b03b4e2b1ad2f7df032/types_shapely-2.1.0.20260408-py3-none-any.whl", hash = "sha256:8a31e2b074342a363f0c9d0c7d6e1e6c0dcce302a92ef94d64d0ca2a2b94a1d1", size = 37818, upload-time = "2026-04-08T04:34:41.243Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/3a/b04296452d18c43234420897d4fb7ed06b411a9802e2b47e3c7adaff84b9/types_shapely-2.2.0.20261204-py3-none-any.whl", hash = "sha256:05f098924ee83cbfd665fed3e79b81c8274afe80c63e6c9633d54ffa17cd7c2a", size = 39450, upload-time = "2026-12-04T02:38:26.078Z" },
 ]
 
 [[package]]
