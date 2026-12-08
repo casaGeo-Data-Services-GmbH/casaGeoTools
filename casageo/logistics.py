@@ -264,6 +264,9 @@ class TSPResult(CasaGeoResult):
                 row["position_latitude"]    = item.get("lat")
                 # fmt: on
 
+            if True:
+                row["timestamp"] = self._timestamp
+
             if fcs := item.get("failedConstraints", []):
                 # fmt: off
                 row["error_code"]           = "failed_constraints"

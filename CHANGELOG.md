@@ -5,6 +5,7 @@
 ### Fixed
 
 - Fix serialization of `datetime` objects in `isoline()` and `routes()`
+- Fix missing `timestamp` field in TSP results
 
 
 
